@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>For Daddy</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <canvas id="sparkles"></canvas>
+
+  <!-- Screen 1 -->
+  <section class="screen screen1 is-active" data-step="1">
+    <div class="center">
+      <p class="dots">••••••••••••••••••••••</p>
+      <h1 class="t1">hi daddy,<br>i have to say something.</h1>
+      <button class="pill" data-next>Get Started</button>
+    </div>
+  </section>
+
+  <!-- Screen 2 -->
+  <section class="screen screen2" data-step="2">
+    <div class="center">
+      <h1 class="t2 glow">i love you daddy</h1>
+      <button class="pill" data-next>Open</button>
+    </div>
+  </section>
+
+  <!-- Scene 3 (video-like) -->
+  <section class="scene" data-step="3">
+    <div class="topline">
+      <div class="love glow">I LOVE U</div>
+      <div class="arrow">↓</div>
+    </div>
+
+    <div class="bouquetWrap">
+      <!-- simple hand-drawn bouquet (original) -->
+      <svg class="bouquet" viewBox="0 0 360 420" aria-hidden="true">
+        <!-- stems (draw) -->
+        <path class="stem s1" d="M170 380 C160 330, 135 290, 120 255 C105 220, 118 190, 140 170" />
+        <path class="stem s2" d="M190 380 C200 330, 225 290, 240 255 C255 220, 242 190, 220 170" />
+        <path class="stem s3" d="M180 385 C180 330, 178 295, 178 255 C178 215, 190 190, 182 160" />
+        <path class="stem s4" d="M160 385 C140 345, 110 315, 92 285 C75 255, 82 220, 105 200" />
+        <path class="stem s5" d="M200 385 C220 345, 250 315, 268 285 C285 255, 278 220, 255 200" />
+
+        <!-- leaves -->
+        <path class="leaf l1" d="M135 275 C110 270, 105 295, 128 305 C150 312, 158 290, 135 275 Z"/>
+        <path class="leaf l2" d="M225 275 C250 270, 255 295, 232 305 C210 312, 202 290, 225 275 Z"/>
+        <path class="leaf l3" d="M105 240 C85 242, 85 265, 105 268 C125 272, 128 248, 105 240 Z"/>
+        <path class="leaf l4" d="M255 240 C275 242, 275 265, 255 268 C235 272, 232 248, 255 240 Z"/>
+
+        <!-- flowers (bloom pop) -->
+        <g class="bloom b1" transform="translate(140 165)">
+          <circle class="core" cx="0" cy="0" r="5"/>
+          <path class="petal" d="M0 -18 C8 -14 10 -6 0 -4 C-10 -6 -8 -14 0 -18 Z"/>
+          <path class="petal" d="M18 0 C14 8 6 10 4 0 C6 -10 14 -8 18 0 Z"/>
+          <path class="petal" d="M0 18 C-8 14 -10 6 0 4 C10 6 8 14 0 18 Z"/>
+          <path class="petal" d="M-18 0 C-14 -8 -6 -10 -4 0 C-6 10 -14 8 -18 0 Z"/>
+        </g>
+
+        <g class="bloom b2" transform="translate(220 170)">
+          <circle class="core" cx="0" cy="0" r="5"/>
+          <path class="petal" d="M0 -18 C8 -14 10 -6 0 -4 C-10 -6 -8 -14 0 -18 Z"/>
+          <path class="petal" d="M18 0 C14 8 6 10 4 0 C6 -10 14 -8 18 0 Z"/>
+          <path class="petal" d="M0 18 C-8 14 -10 6 0 4 C10 6 8 14 0 18 Z"/>
+          <path class="petal" d="M-18 0 C-14 -8 -6 -10 -4 0 C-6 10 -14 8 -18 0 Z"/>
+        </g>
+
+        <g class="bloom b3" transform="translate(182 155)">
+          <circle class="core" cx="0" cy="0" r="6"/>
+          <path class="petal" d="M0 -22 C10 -17 12 -6 0 -4 C-12 -6 -10 -17 0 -22 Z"/>
+          <path class="petal" d="M22 0 C17 10 6 12 4 0 C6 -12 17 -10 22 0 Z"/>
+          <path class="petal" d="M0 22 C-10 17 -12 6 0 4 C12 6 10 17 0 22 Z"/>
+          <path class="petal" d="M-22 0 C-17 -10 -6 -12 -4 0 C-6 12 -17 10 -22 0 Z"/>
+        </g>
+
+        <g class="bloom b4" transform="translate(105 200)">
+          <circle class="core" cx="0" cy="0" r="4.5"/>
+          <path class="petal" d="M0 -16 C7 -12 9 -6 0 -4 C-9 -6 -7 -12 0 -16 Z"/>
+          <path class="petal" d="M16 0 C12 7 6 9 4 0 C6 -9 12 -7 16 0 Z"/>
+          <path class="petal" d="M0 16 C-7 12 -9 6 0 4 C9 6 7 12 0 16 Z"/>
+          <path class="petal" d="M-16 0 C-12 -7 -6 -9 -4 0 C-6 9 -12 7 -16 0 Z"/>
+        </g>
+
+        <g class="bloom b5" transform="translate(255 200)">
+          <circle class="core" cx="0" cy="0" r="4.5"/>
+          <path class="petal" d="M0 -16 C7 -12 9 -6 0 -4 C-9 -6 -7 -12 0 -16 Z"/>
+          <path class="petal" d="M16 0 C12 7 6 9 4 0 C6 -9 12 -7 16 0 Z"/>
+          <path class="petal" d="M0 16 C-7 12 -9 6 0 4 C9 6 7 12 0 16 Z"/>
+          <path class="petal" d="M-16 0 C-12 -7 -6 -9 -4 0 C-6 9 -12 7 -16 0 Z"/>
+        </g>
+
+        <!-- ribbon wrap -->
+        <path class="ribbon" d="M125 395 C155 360, 205 360, 235 395 L180 415 Z"/>
+        <path class="ribbonLine" d="M150 388 C170 372, 190 372, 210 388" />
+      </svg>
+
+      <div class="msgCard" id="msgCard">
+        <div class="msg glow" id="typed"></div>
+      </div>
+    </div>
+  </section>
+</body>
+          </html>
